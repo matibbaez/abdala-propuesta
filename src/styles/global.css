@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@theme {
+  /* Tipografía: Elegancia Editorial */
+  --font-sans: "Montserrat", sans-serif; /* Moderna y geométrica para textos */
+  --font-serif: "Bodoni Moda", serif; /* MUY elegante para títulos, estilo Vogue */
+
+  /* PALETA ABDALA (Navy & Coral) */
+  --color-brand-dark: #1e3a52; /* El azul de su post (aproximado) */
+  --color-brand-primary: #2c5270; /* Un tono más claro para variaciones */
+  
+  --color-accent: #ef4444; /* Rojo Coral fuerte (como las líneas del post) */
+  --color-accent-light: #fca5a5; 
+  
+  --color-text-main: #ffffff; /* Texto blanco sobre fondo oscuro */
+  --color-text-muted: #cbd5e1;
+}
